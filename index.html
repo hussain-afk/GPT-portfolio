@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Hussain | Creative Technologist Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d1117]/95 backdrop-blur-sm shadow-xl shadow-black/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a id="logo-name" href="#"
+                class="text-2xl font-extrabold tracking-tight text-white hover:text-[#58a6ff] transition duration-300">
+                MHM<span class="text-[#58a6ff]">.</span>Dev
+            </a>
+
+            <div class="flex items-center space-x-4">
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#projects" class="nav-link text-sm font-medium">Projects</a>
+                    <a href="#about" class="nav-link text-sm font-medium">About</a>
+                    <a href="#contact" class="nav-link text-sm font-medium">Contact</a>
+
+                    <button id="theme-toggle" aria-label="Toggle Theme">
+                        <svg id="sun-icon" class="hidden h-5 w-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z">
+                            </path>
+                        </svg>
+                        <svg id="moon-icon" class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </button>
+                </nav>
+
+                <div class="flex md:hidden items-center">
+                    <button id="mobile-theme-toggle-btn" class="p-2 text-white">
+                        <i class="fa-solid fa-circle-half-stroke"></i>
+                    </button>
+                    <button id="mobile-menu-button" class="text-white focus:outline-none p-2 ml-2">
+                        <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <nav id="mobile-menu"
+            class="hidden md:hidden flex flex-col items-center bg-[#0d1117] border-t border-[#30363d] py-6 space-y-5">
+            <a href="#projects" class="nav-link text-lg font-medium">Projects</a>
+            <a href="#about" class="nav-link text-lg font-medium">About</a>
+            <a href="#contact" class="nav-link text-lg font-medium">Contact</a>
+        </nav>
+    </header>
+
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero Section -->
+        <section id="home" class="py-24 md:py-36 text-center">
+            <div class="home-content">
+                <div class="w-content">
+                    <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-6 leading-tight">
+                        Hi, I'm <br><span class="text-[#58a6ff]">Muhammad Hussain</span>.
+                    </h1>
+                    <p class="max-w-3xl mx-auto text-lg sm:text-xl text-[#8b949e] mb-10">
+                        HTML & CSS developer focused on building clean, responsive, and user-friendly websites.
+                        <span></span>
+                    </p>
+                    <p class="max-w-3xl mx-auto text-lg sm:text-xl text-[#8b949e] mb-10">
+                        <span id="typing-text" class="text-white border-r-2 border-[#58a6ff] pr-1"></span>
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#projects"
+                            class="bg-[#58a6ff] hover:bg-[#448cff] text-white font-semibold py-3 px-8 rounded-xl shadow-lg shadow-[#58a6ff]/40 transition duration-300 ease-in-out transform hover:scale-[1.02]">
+                            View My Work
+                        </a>
+                        <a href="#contact"
+                            class="bg-transparent border border-[#30363d] hover:border-[#58a6ff] text-[#58a6ff] hover:text-white hover:bg-[#58a6ff] font-semibold py-3 px-8 rounded-xl transition duration-300 ease-in-out">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="my-img">
+                    <img src="./images/my profile.jpg" alt="">
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Horizontal Rule Separator -->
+        <div class="h-[1px] bg-[#30363d] mb-16"></div>
+
+        <!-- 2. Projects Section -->
+        <section id="projects" class="py-16">
+            <h2 class="text-4xl font-bold text-white mb-12 text-center">Featured Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project Card 1 -->
+                <div
+                    class="bg-[#161b22] p-6 rounded-2xl shadow-xl border border-[#30363d] hover:border-[#58a6ff] transition duration-300 transform hover:scale-[1.02]">
+                    <h3 class="text-2xl font-semibold text-white mb-3">My Portfolio Website</h3>
+                    <p class="text-[#8b949e] mb-4">A personal portfolio showcasing my projects and skills using only
+                        HTML and CSS & JavaScript(js).</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">HTML</span>
+                        <span class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">CSS</span>
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">JS</span>
+                    </div>
+                    <a href="#" class="inline-flex items-center text-[#58a6ff] hover:underline font-medium">
+                        View Details
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div
+                    class="bg-[#161b22] p-6 rounded-2xl shadow-xl border border-[#30363d] hover:border-[#58a6ff] transition duration-300 transform hover:scale-[1.02]">
+                    <h3 class="text-2xl font-semibold text-white mb-3">Login Page Design</h3>
+                    <p class="text-[#8b949e] mb-4">A modern and responsive login page built with clean layout and
+                        colors.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">HTML</span>
+                        <span class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">CSS</span>
+                        <!-- <span class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full"></span> -->
+                    </div>
+                    <a href="./projects/login page/index.html"
+                        class="inline-flex items-center text-[#58a6ff] hover:underline font-medium">
+                        View Details
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-[#161b22] p-6 rounded-2xl shadow-xl border border-[#30363d] hover:border-[#58a6ff] transition duration-300 transform hover:scale-[1.02]">
+                    <h3 class="text-2xl font-semibold text-white mb-3">AI Content Summarizer</h3>
+                    <p class="text-[#8b949e] mb-4">A tool using machine learning models to automatically summarize
+                        long-form articles into key bullet points.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span
+                            class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">Python</span>
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">TensorFlow</span>
+                        <span
+                            class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">Flask</span>
+                    </div>
+                    <a href="#" class="inline-flex items-center text-[#58a6ff] hover:underline font-medium">
+                        View Details
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-[#161b22] p-6 rounded-2xl shadow-xl border border-[#30363d] hover:border-[#58a6ff] transition duration-300 transform hover:scale-[1.02]">
+                    <h3 class="text-2xl font-semibold text-white mb-3">E-commerce Homepage</h3>
+                    <p class="text-[#8b949e] mb-4">A simple online store homepage layout with navigation and product
+                        sections.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">HTML</span>
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">CSS</span>
+                        <span class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">JS</span>
+                    </div>
+                    <a href="./projects/A U R A S T O R E/index.html"
+                        class="inline-flex items-center text-[#58a6ff] hover:underline font-medium">
+                        View Details
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-[#161b22] p-6 rounded-2xl shadow-xl border border-[#30363d] hover:border-[#58a6ff] transition duration-300 transform hover:scale-[1.02]">
+                    <h3 class="text-2xl font-semibold text-white mb-3">Restaurant Landing Page</h3>
+                    <p class="text-[#8b949e] mb-4">A landing page design for a restaurant including hero section, menu
+                        highlights, and contact information.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">HTML</span>
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">CSS</span>
+                        <!-- <span class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">Flask</span> -->
+                    </div>
+                    <a href="./projects/resturant landing page/index.html"
+                        class="inline-flex items-center text-[#58a6ff] hover:underline font-medium">
+                        View Details
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-[#161b22] p-6 rounded-2xl shadow-xl border border-[#30363d] hover:border-[#58a6ff] transition duration-300 transform hover:scale-[1.02]">
+                    <h3 class="text-2xl font-semibold text-white mb-3">Fitness Club Landing Page</h3>
+                    <p class="text-[#8b949e] mb-4">A clean and modern landing page for a fitness club with membership
+                        plans, trainer profiles, and call-to-action buttons.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span
+                            class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">Python</span>
+                        <span
+                            class="text-xs font-medium text-[#58a6ff] bg-[#58a6ff]/10 px-3 py-1 rounded-full">TensorFlow</span>
+                        <span
+                            class="text-xs font-medium text-[#c9d1d9] bg-[#30363d] px-3 py-1 rounded-full">Flask</span>
+                    </div>
+                    <a href="./projects/fitcore gym/index.html"
+                        class="inline-flex items-center text-[#58a6ff] hover:underline font-medium">
+                        View Details
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horizontal Rule Separator -->
+        <div class="h-[1px] bg-[#30363d] mt-16 mb-16"></div>
+
+        <!-- 3. About Section -->
+        <section id="about" class="py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+                <div class="lg:col-span-1">
+                    <h2 class="text-4xl font-bold text-white mb-4 lg:mb-0">About Me</h2>
+                </div>
+                <div class="lg:col-span-2 text-lg text-[#8b949e]">
+                    <p class="mb-6">
+                        I am a **Full Stack Developer** with 6 years of experience transforming complex ideas into
+                        elegant, functional software. My journey began in graphic design, which gave me a deep
+                        appreciation for the user experience, now fueling my passion for writing pixel-perfect and
+                        performant code.
+                    </p>
+                    <p class="mb-6">
+                        I specialize in modern JavaScript frameworks like **React** and **Vue.js** on the front end, and
+                        **Node.js/Python** ecosystems for scalable backend services. I thrive in environments where
+                        continuous learning and collaboration are key.
+                    </p>
+                    <p>
+                        Beyond coding, I'm passionate about open-source contributions and mentoring junior developers.
+                        Let's build something impactful together.
+                    </p>
+                    <div class="dropdown mt-6">
+                        <button id="resumeBtn" class="dropbtn flex items-center gap-2">
+                            Download Documents <i class="fa-solid fa-download"></i>
+                        </button>
+                        <div id="resumeDropdown" class="dropdown-content hidden absolute z-10">
+                            <a href="./documents/My Resume.pdf" download>Resume (CV) <i
+                                    class="fa-solid fa-file ml-2"></i></a>
+                            <a href="./documents/Coursera WORDPRESS.pdf" download>Coursera Certificate <i
+                                    class="fa-solid fa-certificate ml-2"></i></a>
+                            <a href="./documents/java certification .pdf" download>Cisco Certificate <i
+                                    class="fa-solid fa-certificate ml-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horizontal Rule Separator -->
+        <div class="h-[1px] bg-[#30363d] mt-16 mb-16"></div>
+
+        <!-- 4. Contact Section -->
+        <section id="contact" class="py-16 max-w-2xl mx-auto">
+            <h2 class="text-4xl font-bold text-white mb-12 text-center">Get In Touch</h2>
+
+            <div class="bg-[#161b22] p-8 rounded-2xl shadow-2xl border border-[#30363d]">
+                <p class="text-[#8b949e] mb-6 text-center">
+                    Have a project in mind or just want to say hello? Send me a message, and I'll get back to you as
+                    soon as possible.
+                </p>
+
+
+                <a href="mailto:hussainkadir245@gmail.com">
+                    <button type="submit"
+                        class="w-full bg-[#58a6ff] hover:bg-[#448cff] text-white font-semibold py-3 rounded-lg shadow-lg shadow-[#58a6ff]/40 transition duration-300 ease-in-out transform hover:scale-[1.01]">
+                        Send Message Through Email
+                    </button>
+                </a>
+
+
+            </div>
+        </section>
+
+    </main>
+    <script src="./app.js"></script>
+
+
+    <!-- Footer -->
+    <footer class="mt-20 border-t border-[#30363d] py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-[#8b949e]">
+            <p>&copy; 2025 Muhammad Hussain Memon. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
